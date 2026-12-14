@@ -1,0 +1,18 @@
+.btn-watchlist {
+    background: linear-gradient(90deg, #7b2ff7, #f107a3);
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: transform 0.25;
+}
+
+.btn-watchlist:hover {
+    color: #fff;
+    transform: scale(1.03);
+}
+
+.btn-watchlist:disabled {
+  background: #adb5bd;
+  color: #fff;
+}
