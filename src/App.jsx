@@ -85,7 +85,13 @@ function App() {
         </div>
       }
       <hr></hr>
-      <WatchLists watchList = {watchList} onRemove = {removeFromWatchList} />   
+      <WatchLists watchList = {watchList} onRemove = {removeFromWatchList} />  
+
+      {watchList.length > 0 && (
+        <a href="#watchlist" className="btn btn-dark rounded-pill shadow floating-btn">
+          View Watchlist <span className="badge text-bg-warning ms-1">{watchList.length}</span> ↓
+        </a>
+      )} 
     </div>
   )
 }

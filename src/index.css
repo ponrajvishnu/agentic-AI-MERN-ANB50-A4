@@ -1,3 +1,14 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.floating-btn {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 1000;
+}
+
 .btn-watchlist {
     background: linear-gradient(90deg, #7b2ff7, #f107a3);
     color: #fff;

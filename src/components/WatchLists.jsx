@@ -2,7 +2,7 @@ import React from 'react'
 
 function WatchLists({ watchList, onRemove }) {
   return (
-    <div className="row justify-content-center my-4">
+    <div id="watchlist" className="row justify-content-center my-4">
         <div className="col-lg-8">
             <h2 className="text-center mb-3">
                {watchList.length} {watchList.length <= 1 ? 'Movie' : 'Movies' } in your list
